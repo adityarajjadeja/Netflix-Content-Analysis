@@ -129,7 +129,7 @@ Understand how Netflix content is distributed across different audience rating c
 | Jupyter Notebook | Data analysis and experimentation |
 | Git & GitHub | Version control and project hosting |
 
-Project Analysis Screenshots
+## 📸 Project Analysis Screenshots
 
 1. Netflix Content Analysis
 
@@ -144,6 +144,7 @@ Project Analysis Screenshots
 <p align="center">
   <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/Movies%20vs%20TV%20Shows%20Distribution.jpeg" alt="Movies vs TV Shows Distribution" width="100%">
 </p>
+
 
 ## 🔄 Project Workflow
 
@@ -282,7 +283,4 @@ MCA Graduate | Aspiring Data Scientist
 Interested in Data Science, Machine Learning, Business Intelligence and Artificial Intelligence.
 
 ---
-
-
-
 
