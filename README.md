@@ -129,6 +129,22 @@ Understand how Netflix content is distributed across different audience rating c
 | Jupyter Notebook | Data analysis and experimentation |
 | Git & GitHub | Version control and project hosting |
 
+Project Analysis Screenshots
+
+1. Netflix Content Analysis
+
+<p align="center">   <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/content_analysis.jpeg" alt="Netflix Content Analysis" width="100%"> </p>
+
+2. Netflix Genre Analysis
+
+<p align="center">   <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/genre_analysis.jpeg" alt="Netflix Genre Analysis" width="100%"> </p>
+
+3. Movies vs TV Shows Distribution
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/Movies%20vs%20TV%20Shows%20Distribution.jpeg" alt="Movies vs TV Shows Distribution" width="100%">
+</p>
+
 ## 🔄 Project Workflow
 
 ```mermaid
@@ -267,20 +283,6 @@ Interested in Data Science, Machine Learning, Business Intelligence and Artifici
 
 ---
 
-Project Analysis Screenshots
 
-1. Netflix Content Analysis
-
-<p align="center">   <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/content_analysis.jpeg" alt="Netflix Content Analysis" width="100%"> </p>
-
-2. Netflix Genre Analysis
-
-<p align="center">   <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/genre_analysis.jpeg" alt="Netflix Genre Analysis" width="100%"> </p>
-
-3. Movies vs TV Shows Distribution
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/Movies%20vs%20TV%20Shows%20Distribution.jpeg" alt="Movies vs TV Shows Distribution" width="100%">
-</p>
 
 
