@@ -62,13 +62,15 @@ The goal is to transform raw Netflix catalogue data into meaningful business ins
 
 The project includes an interactive Netflix-inspired dashboard developed using Streamlit and Plotly.
 
-<!-- Replace the image path with your actual screenshot -->
+🎬 Netflix Business Intelligence Dashboard
 
-🎬 Netflix Dashboard Preview
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityarajjadeja/Netflix-Content-Analysis/main/images/dashboard_overview.jpeg" alt="Netflix Dashboard Overview" width="100%">
+</p>
 
-
-
-Interactive Netflix Business Intelligence Dashboard
+<p align="center">
+  <i>Interactive Netflix Business Intelligence Dashboard</i>
+</p>
 
 ### Dashboard Components
 
