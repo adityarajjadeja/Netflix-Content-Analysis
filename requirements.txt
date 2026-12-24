@@ -1,0 +1,15 @@
+# Core data analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Interactive dashboard
+streamlit
+
+# Jupyter Notebook
+jupyter
+ipykernel
