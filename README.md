@@ -64,13 +64,11 @@ The project includes an interactive Netflix-inspired dashboard developed using S
 
 <!-- Replace the image path with your actual screenshot -->
 
-<p align="center">
-  <img src="images/dashboard_overview.png" width="100%" alt="Netflix Dashboard Preview"/>
-</p>
+🎬 Netflix Dashboard Preview
 
-<p align="center">
-  <i>Interactive Netflix Business Intelligence Dashboard</i>
-</p>
+
+
+Interactive Netflix Business Intelligence Dashboard
 
 ### Dashboard Components
 
@@ -267,27 +265,20 @@ Interested in Data Science, Machine Learning, Business Intelligence and Artifici
 
 ---
 
-<p align="center">
-  <img src="images/dashboard_overview"
-       width="100%"
-       alt="Netflix Dashboard Overview"/>
-</p>
+📸 Project Screenshots
 
-<p align="center">
-  <img src="images/content_analysis"
-       width="100%"
-       alt="Netflix Content Analysis"/>
-</p>
+Netflix Dashboard Overview
 
-<p align="center">
-  <img src="images/genre_analysis"
-       width="100%"
-       alt="Netflix Genre Analysis"/>
-</p>
 
-<p align="center">
-  <img src="images/Movies vs TV Shows Distribution"
-       width="100%"
-       alt="Movies vs TV Shows Distribution"/>
-</p>
+
+Netflix Content Analysis
+
+
+
+Netflix Genre Analysis
+
+
+
+Movies vs TV Shows Distribution
+
 
